@@ -123,7 +123,7 @@ Write new code in Rust, or TypeScript for the web, when the platform allows it. 
 - Review nitpicky and critical, and think every change through, security above all. Raise every nitpick, and request changes as many times as it takes to get it right.
 - Fix small things yourself. A nitpick or small change the reviewer can make (a name, a constant, a missing test case, wording, a type) is committed to the pull request branch by the reviewer, and the review lists each commit. Request changes only for what needs the author: a design question, a large change, or a fix the reviewer isn't sure of.
 - Unblock what you review. A reviewer also fixes merge conflicts (merge `master` into the branch; never rebase or force-push someone else's branch) and red CI on the pull request, test-first when the cause is a bug. Say in the review what was fixed and why.
-- Pushing to a branch makes you one of its owners. An owner never approves it: someone who pushed nothing to it approves its latest commit before it merges. A reviewer who pushes fixes therefore doesn't approve, and requests review from the other side instead.
+- Every commit is signed off by someone who didn't push it. The approving review covers the author's commits. When a reviewer pushes to the author's branch, the author reads the reviewer's commits and confirms them in a pull request comment, naming the last commit, before it merges; GitHub doesn't let the author approve their own pull request.
 - When your own work is under review, address every nitpick before merging.
 - Ask hill for advice on implementation details.
 
