@@ -14,6 +14,8 @@ All under [github.com/AnkiQuest](https://github.com/AnkiQuest). Every default br
 | AnkiQuest-Desktop | none | The Anki desktop add-on (Python). |
 | AnkiQuest-Android | ankidroid/Anki-Android | The Android app (Kotlin): AnkiDroid with AnkiQuest added, and AnkiQuest Lite for stock AnkiDroid users (coming). |
 | AnkiQuest-Anki | ankitects/anki | Anki's core for the Android app: upstream plus RWKV and FSRS-7. |
+| AnkiQuest-Anki-Core-I18n | ankitects/anki-core-i18n | Anki's core strings, AnkiQuest-Anki's `ftl/core-repo`: upstream plus JSchoreels' FSRS-7 and RWKV strings. |
+| AnkiQuest-Anki-Desktop-Ftl | ankitects/anki-desktop-ftl | Anki's desktop strings, AnkiQuest-Anki's `ftl/qt-repo`. |
 | AnkiQuest-Android-Backend | ankidroid/Anki-Android-Backend | The app's Rust backend, built from AnkiQuest-Anki; published to Maven Central. |
 | AnkiQuest-GarmAnki | sypianski/garmanki | Garmin watch app and its Android companion. |
 | AnkiQuest-Android-MCP | ankimcp/ankidroid-mcp | MCP server on Android for AnkiDroid and AnkiQuest. |
@@ -130,6 +132,9 @@ Write new code in Rust, or TypeScript for the web, when the platform allows it. 
 ## Forks and wiring
 
 ```
+ankitects/anki-core-i18n        --pr-->  AnkiQuest/AnkiQuest-Anki-Core-I18n master
+ankitects/anki-desktop-ftl      --pr-->  AnkiQuest/AnkiQuest-Anki-Desktop-Ftl master
+                                             | git submodules (ftl/)
 ankitects/anki                  --pr-->  AnkiQuest/AnkiQuest-Anki master
                                              | git submodule
 ankidroid/Anki-Android-Backend  --pr-->  AnkiQuest/AnkiQuest-Android-Backend master
